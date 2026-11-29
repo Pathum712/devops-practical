@@ -6,4 +6,4 @@ def test_hello():
     response = client.get('/')
 
     assert response.status_code == 200
-    assert response.data == b"Hello, DevOps World! We are LIVE on Render!"
+    assert response.data == b"CI/CD and Docker Pipeline is a massive success! V2"
